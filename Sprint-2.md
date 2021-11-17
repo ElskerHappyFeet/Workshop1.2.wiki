@@ -142,4 +142,4 @@ Skal kunne måle CO2 niveauet
 Skal kunne lave en liste og sende den til liste af sensorer
 Sensorer
 
-
+![](https://raw.githubusercontent.com/wiki/ElskerHappyFeet/Workshop1.2/UML.png)
